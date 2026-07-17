@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>小刘厨房</title>
+
+
+<style>
+
+
+*{
+box-sizing:border-box;
+}
+
+
+body{
+
+font-family:"Microsoft YaHei",Arial;
+
+background:#fff8f0;
+
+max-width:600px;
+
+margin:auto;
+
+padding:15px;
+
+}
+
+
+h1{
+
+text-align:center;
+
+font-size:28px;
+
+}
+
+
+.welcome{
+
+text-align:center;
+
+color:#666;
+
+}
+
+
+.menu{
+
+background:white;
+
+padding:15px;
+
+margin:15px 0;
+
+border-radius:15px;
+
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+
+}
+
+
+h2{
+
+margin-top:0;
+
+}
+
+
+.item{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+font-size:18px;
+
+margin:14px 0;
+
+}
+
+
+button{
+
+background:#ff8c42;
+
+color:white;
+
+border:none;
+
+padding:10px 18px;
+
+border-radius:20px;
+
+font-size:16px;
+
+}
+
+
+.selected{
+
+background:#4caf50;
+
+}
+
+
+#order{
+
+background:white;
+
+padding:15px;
+
+border-radius:15px;
+
+}
+
+
+textarea{
+
+width:100%;
+
+height:80px;
+
+border-radius:10px;
+
+padding:10px;
+
+font-size:16px;
+
+}
+
+
+.submit{
+
+width:100%;
+
+margin-top:15px;
+
+background:#e64a19;
+
+font-size:18px;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h1>🍲 小刘厨房</h1>
+
+
+<p class="welcome">
+
+今天想吃什么？
+
+</p>
+
+<div class="menu">
+
+<h2>🍖 荤菜</h2>
+
+
+<div class="item">
+红烧鸡
+<button onclick="choose(this,'红烧鸡')">想吃</button>
+</div>
+
+
+<div class="item">
+可乐鸡翅
+<button onclick="choose(this,'可乐鸡翅')">想吃</button>
+</div>
+
+
+<div class="item">
+双椒鸡腿肉
+<button onclick="choose(this,'双椒鸡腿肉')">想吃</button>
+</div>
+
+
+<div class="item">
+辣椒炒肉
+<button onclick="choose(this,'辣椒炒肉')">想吃</button>
+</div>
+
+
+<div class="item">
+杏鲍菇牛肉
+<button onclick="choose(this,'杏鲍菇牛肉')">想吃</button>
+</div>
+
+
+<div class="item">
+香菜炒牛肉
+<button onclick="choose(this,'香菜炒牛肉')">想吃</button>
+</div>
+
+
+<div class="item">
+卤鸡爪
+<button onclick="choose(this,'卤鸡爪')">想吃</button>
+</div>
+
+
+<div class="item">
+炖猪蹄
+<button onclick="choose(this,'炖猪蹄')">想吃</button>
+</div>
+
+
+<div class="item">
+糖醋排骨
+<button onclick="choose(this,'糖醋排骨')">想吃</button>
+</div>
+
+
+<div class="item">
+肉末茄子
+<button onclick="choose(this,'肉末茄子')">想吃</button>
+</div>
+
+
+<div class="item">
+蒜苔炒肉
+<button onclick="choose(this,'蒜苔炒肉')">想吃</button>
+</div>
+
+
+</div>
+
+<div class="menu">
+
+<h2>🥬 素菜</h2>
+
+
+<div class="item">
+西红柿炒蛋
+<button onclick="choose(this,'西红柿炒蛋')">想吃</button>
+</div>
+
+
+<div class="item">
+青椒土豆丝
+<button onclick="choose(this,'青椒土豆丝')">想吃</button>
+</div>
+
+
+<div class="item">
+蚝油生菜
+<button onclick="choose(this,'蚝油生菜')">想吃</button>
+</div>
+
+
+<div class="item">
+清炒青菜
+<button onclick="choose(this,'清炒青菜')">想吃</button>
+</div>
+
+
+<div class="item">
+炒花菜
+<button onclick="choose(this,'炒花菜')">想吃</button>
+</div>
+
+
+<div class="item">
+干锅包菜
+<button onclick="choose(this,'干锅包菜')">想吃</button>
+</div>
+
+
+<div class="item">
+青椒炒鸡蛋
+<button onclick="choose(this,'青椒炒鸡蛋')">想吃</button>
+</div>
+
+
+<div class="item">
+韭黄炒鸡蛋
+<button onclick="choose(this,'韭黄炒鸡蛋')">想吃</button>
+</div>
+
+
+<div class="item">
+辣炒菠菜
+<button onclick="choose(this,'辣炒菠菜')">想吃</button>
+</div>
+
+
+</div>
+
+<div class="menu">
+
+<h2>🍲 汤</h2>
+
+
+<div class="item">
+玉米排骨汤
+<button onclick="choose(this,'玉米排骨汤')">想吃</button>
+</div>
+
+
+<div class="item">
+紫菜蛋汤
+<button onclick="choose(this,'紫菜蛋汤')">想吃</button>
+</div>
+
+
+<div class="item">
+西红柿鸡蛋汤
+<button onclick="choose(this,'西红柿鸡蛋汤')">想吃</button>
+</div>
+<script>
+
+let foods=[];
+
+
+function choose(btn,name){
+
+
+if(foods.includes(name)){
+
+
+foods=foods.filter(
+item=>item!=name
+);
+
+
+btn.classList.remove("selected");
+
+btn.innerHTML="想吃";
+
+
+}else{
+
+
+foods.push(name);
+
+
+btn.classList.add("selected");
+
+btn.innerHTML="已选";
+
+
+}
+
+
+show();
+
+
+}
+
+
+
+
+function show(){
+
+
+let box=document.getElementById("list");
+
+
+if(foods.length==0){
+
+box.innerHTML="还没有选择菜品";
+
+
+}else{
+
+
+box.innerHTML=foods.join("<br>");
+
+
+}
+
+
+}
+
+
+
+
+function submitOrder(){
+
+
+let note=document.getElementById("note").value;
+
+
+let order={
+
+time:new Date().toLocaleString(),
+
+foods:foods,
+
+note:note
+
+};
+
+
+
+let orders=JSON.parse(
+
+localStorage.getItem("orders") || "[]"
+
+);
+
+
+
+orders.push(order);
+
+
+
+localStorage.setItem(
+
+"orders",
+
+JSON.stringify(orders)
+
+);
+
+
+
+alert("✅ 点菜成功，小刘已经收到");
+
+
+
+foods=[];
+
+show();
+
+
+}
+
+
+</script>
+
+</div>
+
+<div id="order">
+
+<h2>📝 已选择</h2>
+
+
+<p id="list">
+还没有选择菜品
+</p>
+
+
+<h3>备注</h3>
+
+
+<textarea id="note" placeholder="例如：少盐、不要辣"></textarea>
+
+
+<button class="submit" onclick="submitOrder()">
+
+提交订单
+
+</button>
+
+
+</div>
